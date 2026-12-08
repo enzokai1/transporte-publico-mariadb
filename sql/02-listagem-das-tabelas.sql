@@ -1,0 +1,24 @@
+USE TransportePublico;
+
+SELECT * FROM Empresa_Transporte;
+SELECT * FROM Onibus;
+SELECT * FROM Funcionarios;
+SELECT * FROM Motoristas;
+SELECT * FROM Mecanicos;
+SELECT * FROM Conserto;
+SELECT * FROM EscalaTrabalho;
+SELECT * FROM possui_escala;
+SELECT * FROM Linha_Onibus;
+SELECT * FROM Itinerarios;
+SELECT * FROM HorariosProgramados;
+SELECT * FROM Viagens;
+SELECT * FROM executa;
+SELECT * FROM realiza;
+SELECT * FROM PontoDeParada;
+SELECT * FROM PontoDeOnibus;
+SELECT * FROM Terminal;
+SELECT * FROM passa;
+SELECT * FROM fazer;
+SELECT * FROM possuir;
+SELECT * FROM OcorrenciasOperacionais;
+SELECT * FROM registro_ocorrencias;
